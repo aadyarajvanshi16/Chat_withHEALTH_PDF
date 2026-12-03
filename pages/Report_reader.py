@@ -15,7 +15,7 @@ from langchain_community.vectorstores import FAISS
 from langchain_google_genai import ChatGoogleGenerativeAI
 
 # Change the Gemini model name here ONCE, it is used everywhere below
-MODEL_NAME = "gemini-3.5-flash"
+MODEL_NAME = "gemini-3.8-flash"
 
 # ============= STEP 2: PAGE CONFIGURATION ===============
 
