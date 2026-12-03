@@ -10,7 +10,7 @@ from langchain.agents import create_agent
 from langchain_google_genai import ChatGoogleGenerativeAI
 
 # Keep this SAME as MODEL_NAME in app.py
-MODEL_NAME = "gemini-3.8-flash"
+MODEL_NAME = "gemini-3.5-flash-lite"
 
 # ============= STEP 2: PAGE SETUP ===============
 st.set_page_config(page_title="Find Doctors", page_icon="🏥", layout="wide")
